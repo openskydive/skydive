@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512">
+  <defs>
+    <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#1E3A8A"/>
+      <stop offset="1" stop-color="#38BDF8"/>
+    </linearGradient>
+    <linearGradient id="canopy" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#FFFFFF"/>
+      <stop offset="1" stop-color="#E0F2FE"/>
+    </linearGradient>
+  </defs>
+  <rect width="512" height="512" rx="112" fill="url(#sky)"/>
+  <path d="M96 216 C96 120 176 72 256 72 C336 72 416 120 416 216
+           Q376 188 336 216 Q296 188 256 216 Q216 188 176 216 Q136 188 96 216 Z"
+        fill="url(#canopy)"/>
+  <g stroke="#FFFFFF" stroke-width="7" stroke-linecap="round" opacity="0.9">
+    <line x1="100" y1="214" x2="222" y2="300"/>
+    <line x1="176" y1="214" x2="222" y2="300"/>
+    <line x1="336" y1="214" x2="222" y2="300"/>
+    <line x1="412" y1="214" x2="222" y2="300"/>
+  </g>
+  <path d="M218 300 L218 452 L254 418 L278 468 L304 456 L280 406 L328 402 Z"
+        fill="#0F172A" stroke="#FFFFFF" stroke-width="12" stroke-linejoin="round"/>
+</svg>
