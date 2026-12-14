@@ -1,3 +1,5 @@
+<p align="center"><img src="assets/logo.svg" width="128" alt="OpenSkydive logo"></p>
+
 # OpenSkydive
 
 **An open-source, local-first, cross-platform alternative to voice-driven computer-use agents like OpenAI's Skydive.**
